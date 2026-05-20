@@ -1,0 +1,22 @@
+[
+    {
+        "id":"A_food",
+        "foodname":"Pink's Hot Dogs",
+        "desc":"Famous hot dogs, hamburgers, fries, onion rings and more!A Hollywood legend since 1939! Now voted America’s #1 Hot Dog Stand by Fox News! Get the world’s most famous dogs here. Order a Naked Dog and add your owns toppings to make your very own legendary dog",
+        "image1":"imgs/foodimg/Untitled-1b.jpg"
+    },
+   
+    {
+        "id":"F_food",
+        "foodname":"Dippin' Dots",
+        "desc":"With four locations in the park, you have to try the ice cream of the future!Ice Cream of the future, located in the Wave, Kahuna and Paradise Lagoon areas.",
+        "image1":"imgs/foodimg/Untitled-6a.jpg"
+    },
+    {
+        "id":"G_food",
+        "foodname":"Funnel Cake Factory",
+        "desc":"Serving traditional funnel cakes, as well as our famous funnel cake topped with strawberries and ice cream!Located in The Big Kahuna and The Wave areas, The Funnel Cake Factory is a kid-friendly restaurant in Wisconsin that offers traditional funnel cakes and fountain soda beverages",
+        "image1":"imgs/foodimg/Untitled-7a.jpg"
+    }
+    
+]

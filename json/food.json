@@ -1,0 +1,67 @@
+[
+    {
+        "id":"A_food",
+        "foodname":"Pink's Hot Dogs",
+        "desc":"Famous hot dogs, hamburgers, fries, onion rings and more!A Hollywood legend since 1939! Now voted America’s #1 Hot Dog Stand by Fox News! Get the world’s most famous dogs here. Order a Naked Dog and add your owns toppings to make your very own legendary dog",
+        "image1":"imgs/foodimg/Untitled-1a.jpg",
+        "image2":"imgs/foodimg/Untitled-1b.jpg",
+        "image3":"imgs/foodimg/Untitled-1c.jpg",
+        "image4":"imgs/foodimg/Untitled-1d.jpg"
+    },
+    {
+        "id":"B_food",
+        "foodname":"Pork Sandwiches",
+        "desc":"BBQ Pulled pork sandwiches, topped with coleslaw, and served on a toasted bun.",
+        "image1":"imgs/foodimg/Untitled-2a.jpg",
+        "image2":"imgs/foodimg/Untitled-2b.jpg",
+        "image3":"imgs/foodimg/Untitled-2a.jpg",
+        "image4":"imgs/foodimg/Untitled-2b.jpg"
+    },
+    {
+        "id":"C_food",
+        "foodname":"Potato Patch",
+        "desc":"Potato PatchNoah’s Ark's best kept secret, Potato Patch offers fresh cut fries. Toppings include: bacon, cheese, and gravy. Pepsi fountain beverages and bottled water are also available. Located in the Big Kahuna Area",
+        "image1":"imgs/foodimg/Untitled-3a.jpg",
+        "image2":"imgs/foodimg/Untitled-3a.jpg",
+        "image3":"imgs/foodimg/Untitled-3a.jpg",
+        "image4":"imgs/foodimg/Untitled-3a.jpg"
+    },
+    {
+        "id":"D_food",
+        "foodname":"Paradise Lagoon Restaurant",
+        "desc":"Cool off and grab a drink at the Lagoon Saloon! Located next to Tadpole Bay and features beer, mixed and frozen drinks!Looking for a refreshing draft beer or margarita? Please join us at one of our outdoor bar locations inside Big Kahuna Area, the Wave Area, or Paradise Lagoon area Enjoy some fresh popcorn, a Johnsonville Bratwurst, and more!",
+        "image1":"imgs/foodimg/Untitled-4a.jpg",
+        "image2":"imgs/foodimg/Untitled-4b.jpg",
+        "image3":"imgs/foodimg/Untitled-4c.jpg",
+        "image4":"imgs/foodimg/Untitled-4b.jpg"
+        
+    },
+    {
+        "id":"E_food",
+        "foodname":"Big Kahuna Bar",
+        "desc":"Grab a drink and sit poolside to cool off!Looking for a refreshing draft beer or margarita? Please join us at one of our outdoor bar locations inside Big Kahuna Area.",
+        "image1":"imgs/foodimg/Untitled-5a.jpg",
+        "image2":"imgs/foodimg/Untitled-5b.jpg",
+        "image3":"imgs/foodimg/Untitled-5c.jpg",
+        "image4":"imgs/foodimg/Untitled-5b.jpg"
+    },
+    {
+        "id":"F_food",
+        "foodname":"Dippin' Dots",
+        "desc":"With four locations in the park, you have to try the ice cream of the future!Ice Cream of the future, located in the Wave, Kahuna and Paradise Lagoon areas.",
+        "image1":"imgs/foodimg/Untitled-6a.jpg",
+        "image2":"imgs/foodimg/Untitled-6b.jpg",
+        "image3":"imgs/foodimg/Untitled-6c.jpg",
+        "image4":"imgs/foodimg/Untitled-6d.jpg"
+    },
+    {
+        "id":"G_food",
+        "foodname":"Funnel Cake Factory",
+        "desc":"Serving traditional funnel cakes, as well as our famous funnel cake topped with strawberries and ice cream!Located in The Big Kahuna and The Wave areas, The Funnel Cake Factory is a kid-friendly restaurant in Wisconsin that offers traditional funnel cakes and fountain soda beverages",
+        "image1":"imgs/foodimg/Untitled-7a.jpg",
+        "image2":"imgs/foodimg/Untitled-7a.jpg",
+        "image3":"imgs/foodimg/Untitled-7a.jpg",
+        "image4":"imgs/foodimg/Untitled-7a.jpg"
+    }
+    
+]

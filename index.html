@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>home-page</title>
+
+  <link rel="stylesheet" href="css/main.css">
+
+  <link rel="stylesheet" href="bootstrap file/css.bootstrap.min.css">
+
+  <script defer src="bootstrap file/bootstrap.bundle.min.js"></script>
+
+  <script defer src="https://kit.fontawesome.com/afaface188.js" crossorigin="anonymous"></script>
+
+  <SCript defer src="main.js"></SCript>
+
+</head>
+
+<body >
+
+  <!-- nav start -->
+  <nav id="dynamic-nav" class="navbar navbar-expand-lg navbar-white bg-white">
+    <div class="container-fluid">
+      <a class="navbar-brand " href="index.html"><img src="imgs/logo.png" alt=""></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mynav">
+        <ul class=" mynavul navbar-nav mx-auto mb-2 mb-lg-0 text-md-center text-sm-center  ">
+          <li class="nav-item">
+            <a class="nav-link active" href="index.html">Home</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="attract.html" id="navbarDropdown" role="button" data-bs-toggle="dropdown">
+              attraction
+            </a>
+            <ul class="dropdown-menu text-md-center">
+              <li><a class="dropdown-item" href="rides&slides.html">rides&slides</a></li>
+             
+              <li><a class="dropdown-item" href="foodzone.html">foodzone</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contactus.html#map">locationMap</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="aboutus.html">aboutus</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contactus.html">contactus</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="gallery.html">gallery</a>
+        </li>
+        </ul>
+
+        <div class=" d-flex justify-content-md-center justify-content-sm-center  nav_icon">
+          <a class="nav-link A" href="contactus.html#map"><i class="fa-solid fa-location-dot"></i></a>
+          <a class="nav-link B" href="foodzone.html"><i class="fa-solid fa-burger"></i></a>
+          <a class="nav-link C" href="contactus.html"><i class="fa-solid fa-magnifying-glass"></i></a>
+        </div>
+      </div>
+    </div>
+  </nav>
+  <!-- nav end -->
+
+
+  <!-- slider start -->
+  <div id="myslider" class="carousel carousel-ligth slide d-lg-block d-md-block d-sm-block bg-white"
+    data-bs-ride="carousel">
+    <div class="carousel-indicators ">
+      <button type="button" data-bs-target="#myslider" data-bs-slide-to="0" class="active sldrbtn"></button>
+      <button type="button" data-bs-target="#myslider" data-bs-slide-to="1" class=" sldrbtn"></button>
+      <button type="button" data-bs-target="#myslider" data-bs-slide-to="2" class=" round-circle sldrbtn"></button>
+    </div>
+    <div class="carousel-inner">
+      <div class="carousel-item active" data-bs-interval="10000">
+        <img src="imgs/sliderimg/aquaventure-waterpark.jpg" class="d-block sldrimg w-100" alt="...">
+        <div class="carousel-caption d-none d-md-block sldrpara">
+          <h1 class="A-heading-a">wellcome to</h1>
+
+          <h1 class="A-heading-b">sanjilika water park</h1>
+          <p></p>
+        </div>
+      </div>
+      <div class="carousel-item" data-bs-interval="2000">
+        <img src="imgs/sliderimg/sb-nb-stayplayfeatureresort-desktop-cta.jpg" class="d-block sldrimg w-100" alt="...">
+        <div class="carousel-caption d-none d-md-block sldrpara">
+          <h1 class="B-heading-a">summer Offer</h1>
+          <h3 class="B-heading-b">save up to</h3>
+          <h1 class="B-heading-c">30%</h1>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="imgs/sliderimg/Therme-Erding-munich-germany.jpg" class="d-block sldrimg w-100" alt="...">
+        <div class="carousel-caption d-none d-md-block sldrpara">
+          <h1 class="C-heading-a">choose the best plan</h1>
+          <h3 class="C-heading-b">to fully enjoy </h3>
+          <h1 class="C-heading-c">with your buddies</h1>
+        </div>
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#myslider" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon "></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#myslider" data-bs-slide="next">
+      <span class="carousel-control-next-icon "></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+  <!-- slider end -->
+
+  <!-- timeslot start -->
+  <section class="container">
+    <div class="row">
+      <div class="col-12 col-sm-10 col-md-8 col-lg-6 shadow mx-auto bg-white p-2 text-center myfont rounded "
+        id="timeslot">
+        <a href="timeslot.html">
+          <h3 class="mx-auto mycolor" style="text-decoration:underline ;">TIMING SLOT:</h3>
+        </a>
+        <p class="text-center"><span style="color: var(--mycolor); margin-right: 10px;">OPENING :</span>7:00 AM<span
+            style="color: var(--mycolor); margin-right: 10px;margin-left: 15px;">CLOSING :</span>7:00 PM</p>
+        <p class="m-0 p-0">
+        <div id = "clock" onload="currentTime()" class="d-inline"  style="font-size:32px;font-family: var(--font2);color: var(--mycolor);"></div></p>
+      </div>
+    </div>
+  </section>
+  <!-- timeslot end -->
+
+
+  
+    <!-- card start -->
+    <section class="container">
+    <div class="row   mb-2 align-items-center    mx-0" id="newplans" >
+      <div class="col-11 mx-auto  ">
+        <a href="rides&slides.html">
+          <h4  class="text-center mt-5  " id="newplan" >LATEST DEVELOP</h4>
+        </a>
+
+         <div class="row gy-4 mt-4  " id="latestdevelop">
+           <div class="col-12 col-sm-12 col-md-6 col-lg-4 mx-auto">
+            <div class="card shadow d-flex flex-row  p-1 maincard">
+              <img src="imgs/1st 3 cards/Untitled-1.jpg" alt="" class="card-img-start rounded 
+                   my-auto   shadow"  height="200px" width="150px">
+              <div class="card-body text-start">
+                <h5 class="card-title p-0 ">sejli Wave Pool</h5>
+                <p class="cardpara">Catch a wave in our giant wave pool! Featuring waves every 10 minutes!
+                </p>
+                <a href="rides&slides.html"><button class="card-btn " id="mycardbtn"> readmore</button></a>
+              </div>
+            </div>
+           </div>
+
+           <div class="col-12 col-sm-12 col-md-6 col-lg-4 mx-auto">
+            <div class="card shadow d-flex flex-row  p-1 maincard">
+              <img src="imgs/1st 3 cards/Untitled-2.jpg" alt="" class="card-img-start rounded
+                  my-auto  shadow" height="200px" width="150px">
+              <div class="card-body text-start">
+                <h5 class="card-title p-0 ">Scorpion's Tail</h5>
+                <p class="cardpara">Ten stories high, 400-feet long, and initial drop that sends you plummeting down at more than 50-feet per second.
+                </p>
+                <a href="rides&slides.html"><button class="card-btn " id="mycardbtn"> readmore</button></a>
+              </div>
+            </div>
+           </div>
+
+           <div class="col-12 col-sm-12 col-md-6 col-lg-4 mx-auto">
+            <div class="card shadow d-flex flex-row  p-1 maincard">
+              <img src="imgs/1st 3 cards/Untitled-3.jpg" alt="" class="card-img-start rounded
+                my-auto  shadow" height="200px" width="150px">
+              <div class="card-body text-start">
+                <h5 class="card-title p-0 ">Raja</h5>
+                <p class="cardpara">
+                  The World’s Largest King Cobra makes for a one-of-a-kind ride on the inside of a snake! Grab a tube and get ready to rumble, this race is going to be wild.
+                </p>
+                <a href="rides&slides.html"><button class="card-btn " id="mycardbtn"> readmore</button></a>
+              </div>
+            </div>
+           </div>
+
+         </div>
+      </div>
+    </div>
+  </section>
+    <!-- card end -->
+  
+
+
+
+
+  <!-- aftercard start -->
+  <section class="row mt-5 p-4 mx-0" id="aftercard">
+    <div class="col-12 mx-0 my-auto ">
+      <div class="row mx-0 my-auto gy-1">
+
+        <div class="col-12 col-ms-12 col-md-3 col-lg-3   text-center icon rounded p-1">
+          <a href="booking.html" id="aftercarda"><i class="fa-solid fa-ticket "></i>
+            <h6>YOUR TICKET IS HERE</h6>
+          </a>
+        </div>
+
+        <div class="col-12 col-ms-12 col-md-3 col-lg-3     text-center icon rounded p-1">
+          <a href="contactus.html#map" id="aftercarda"><i class="fa-solid fa-map-location-dot "></i>
+            <h6>LOCATION MAP</h6>
+          </a>
+
+
+        </div>
+
+        <div class="col-12 col-ms-12 col-md-3 col-lg-3     text-center icon rounded p-1">
+          <a href="timeslot.html" id="aftercarda"><i class="fa-solid fa-clock "></i>
+            <h6>TIME SHEDULE</h6>
+          </a>
+        </div>
+
+        <div class="col-12 col-ms-12 col-md-3 col-lg-3      text-center icon rounded p-1">
+          <a href="booking.html#discountherf" id="aftercarda"><i class="fa-solid fa-tags "></i>
+            <h6>PROMO & DIS</h6>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!-- aftercard end -->
+  
+<!-- banner start -->
+<section class="container-fluid  p-0 m-0">
+  <div class="row mx-0 my-5">
+    <div class="col-12 col-sm-12 col-md-12 col-lg-12 p-0">
+      <div class="imgcolor text-center">
+        <img src="imgs/bannaerpics/Untitled-2.jpg" class="img-fluid m-0
+        w-100 h-100" alt="">
+        
+      </div>
+    </div>
+  </div>
+</section>
+<!-- banner end-->
+
+
+ <!-- fixed -->
+ <section class="container-fluid" id="fixed"></section>
+ <!-- fixed -->
+ 
+
+  <!-- subcard start-->
+  <section class=" container subcardcontainer row mx-auto  " id="subcardbg">   <div class="col-11 mx-auto subcardcolordiv my-auto">
+      <h1 class="myfont mycolor my-3 text-center bg-white ">RIDES & SLIDE</h1>
+
+      <div class="row mx-auto" id="ridescard">
+
+        <div class="col-12 col-sm-12 col-md-6 col-lg-4 mx-auto" id="subcardcol">
+          <a href="#">
+            
+            <div class="card shadow w-75 mx-auto my-4  " id="subcard" style="background-image: url(imgs/slides&rides/Untitled-2.jpg);">
+              <div class="card-body mycardbody text-center ">
+                 <div class="myimg" style="height: 250px;"></div>
+                <h5>Paradise Lagoon</h5>
+                 <p>Ready for a challenge? Step up to Paradise Lagoon!</p>
+               </div>
+             </div>
+            
+          </a>
+        </div>
+
+        <div class="col-12 col-sm-12 col-md-6 col-lg-4 mx-auto" id="subcardcol">
+          <a href="#">
+            
+            <div class="card shadow w-75 mx-auto my-4  " id="subcard" style="background-image: url(imgs/slides&rides/Untitled-3.jpg);">
+              <div class="card-body mycardbody text-center ">
+                 <div class="myimg" style="height: 250px;"></div>
+                <h5>Black Anaconda</h5>
+                 <p>Black Anaconda is like a roller coaster! Just add water!
+                  .</p>
+               </div>
+             </div>
+            
+          </a>
+        </div>
+        
+        <div class="col-12 col-sm-12 col-md-6 col-lg-4 mx-auto" id="subcardcol">
+          <a href="#">
+            
+            <div class="card shadow w-75 mx-auto my-4  " id="subcard" style="background-image: url(imgs/slides&rides/Untitled-4.jpg);">
+              <div class="card-body mycardbody text-center ">
+                 <div class="myimg" style="height: 250px;"></div>
+                <h5>Surfing Safari</h5>
+                 <p>Surfing simulator with wild waves
+                  The surf’s always up! 
+                 </p>
+               </div>
+             </div>
+            
+          </a>
+        </div>
+
+
+      </div>
+
+  </section>
+  <!-- subcard end-->  
+
+    <!-- fixed -->
+    <section class="container-fluid" id="fixed"></section>
+    <!-- fixed -->
+    
+     <!-- subcard start-->
+  <section class=" container row mx-auto  " >
+    <div class="col-11 mx-auto  my-auto">
+      <h1 class="myfont mycolor my-3 text-center bg-white">FOOD</h1>
+ 
+ <div class="row mx-auto" id="foodcard" >
+
+   <div class="col-12 col-sm-12 col-md-6 col-lg-4" id="subcardcol">
+     <a href="#">
+       
+       <div class="card shadow w-75 mx-auto my-4 mx-auto " id="subcard" style="background-image: url(sliderimg/newTherme-Erding-munich-germany.png);">
+         <div class="card-body mycardbody text-center ">
+            <div class="myimg" style="height: 200px;"></div>
+           <h5>rides</h5>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Necessitatibus magnam vitae amet id
+             quidem tenetur, ipsum excepturi ipsam maiores sit asperiores ratione.</p>
+          </div>
+        </div>
+       
+     </a>
+   </div>
+
+   <div class="col-12 col-sm-12 col-md-6 col-lg-4" id="subcardcol">
+     <a href="#">
+       
+       <div class="card shadow w-75 mx-auto my-4 mx-auto " id="subcard" style="background-image: url(sliderimg/aquaventure-waterpark.jpg);">
+         <div class="card-body mycardbody text-center ">
+            <div class="myimg" style="height: 200px;"></div>
+           <h5>rides</h5>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Necessitatibus magnam vitae amet id
+             quidem tenetur, ipsum excepturi ipsam maiores sit asperiores ratione.</p>
+          </div>
+        </div>
+       
+     </a>
+   </div>
+   
+   <div class="col-12 col-sm-12 col-md-6 col-lg-4 mx-auto" id="subcardcol">
+     <a href="#">
+       
+       <div class="card shadow w-75 mx-auto my-4 " id="subcard" style="background-image: url(sliderimg/sb-nb-stayplayfeatureresort-desktop-cta.jpg);">
+         <div class="card-body mycardbody text-center ">
+            <div class="myimg" style="height: 200px;"></div>
+           <h5>rides</h5>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Necessitatibus magnam vitae amet id
+             quidem tenetur, ipsum excepturi ipsam maiores sit asperiores ratione.</p>
+          </div>
+        </div>
+       
+     </a>
+   </div>
+
+
+  </div>
+
+  </section>
+  <!-- subcard end-->  
+
+ <!-- fixed -->
+ <section class="container-fluid" id="fixed"></section>
+ <!-- fixed -->
+</div>
+  
+
+  <!-- footer start     -->
+  <div class="container-fluid footer my-auto">
+
+    <footer class="text-center text-lg-start  mt-xl-5 pt-4">
+    
+    <div class="container p-4">
+      
+      <div class="row">
+       
+        <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
+          <h5 class="text-uppercase mb-4 text-white border-bottom text-center">ATTRACTION</h5>
+  
+          <ul class="list-unstyled mb-4 text-center">
+            <li>
+              <a id="footer_a"  href="rides&slides.html" class="text-white">Rides&Slides</a>
+            </li>
+            <li>
+              <a  id="footer_a" href="foodzone.html" class="text-white">FoodZone</a>
+            </li>
+          </ul>
+        </div>
+        
+  
+        <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
+          <h5 class="text-uppercase mb-4 text-white border-bottom text-center">PAGES</h5>
+  
+          <ul class="list-unstyled text-center">
+            <li>
+              <a  id="footer_a" href="index.html" class="text-white">Home</a>
+            </li>
+            <li>
+              <a id="footer_a"  href="aboutus.html" class="text-white">About Us</a>
+            </li>
+            <li>
+              <a id="footer_a"  href="contactus.html" class="text-white">Contact US</a>
+            </li>
+            <li>
+              <a id="footer_a"  href="gallery.html" class="text-white">Gallery</a>
+            </li>
+            <li>
+              <a id="footer_a"  href="#!" class="text-white">Payment</a>
+            </li>
+          </ul>
+        </div>
+       
+  
+      
+        <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
+          <h5 class="text-uppercase mb-4 text-white border-bottom text-center">SOCIAL MEDIA</h5>
+  
+          <ul class="list-unstyled  text-center">
+            <li>
+              <a id="footericon_a"  href="https://www.facebook.com/"> <i id="socialicon" class="fa-brands fa-square-facebook"></i> </a>
+            </li>
+            <li>
+              <a id="footericon_a"  href="https://www.instagram.com/"> <i id="socialicon" class="fa-brands fa-square-instagram"></i> </a>
+            <li>
+              <a id="footericon_a"  href="https://www.youtube.com/"> <i id="socialicon" class="fa-brands fa-square-youtube"></i> </a>
+            </li>
+          </ul>
+        </div>
+       
+  
+        
+        <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
+          <h5 class="text-uppercase mb-4 text-white border-bottom text-center">Sign IN FOR BOOKING</h5>
+  
+          <div class="form-outline form-white mb-4">
+            <input type="email" id="email" class="form-control" required />
+            <label class="form-label text-white" >Email address</label>
+          </div>
+  
+         <a href="booking.html"> <button id="footerbtn" type="submit" class="btn btn-outline-white btn-block text-white">SIGN IN</button>
+        </div></a>
+       
+      </div>
+     
+    </div>
+   
+  
+    
+  
+    
+  </footer>
+  
+  </div>
+  <!--footer end -->
+
+
+<script>
+     function currentTime() {
+  let date = new Date(); 
+  let hh = date.getHours();
+  let mm = date.getMinutes();
+  let ss = date.getSeconds();
+  let session = "AM";
+
+  if(hh === 0){
+      hh = 12;
+  }
+  if(hh > 12){
+      hh = hh - 12;
+      session = "PM";
+   }
+
+   hh = (hh < 10) ? "0" + hh : hh;
+   mm = (mm < 10) ? "0" + mm : mm;
+   ss = (ss < 10) ? "0" + ss : ss;
+    
+   let time = hh + ":" + mm + ":" + ss + " " + session;
+
+  document.getElementById("clock").innerText = time; 
+  let t = setTimeout(function(){ currentTime() }, 1000);
+}
+
+currentTime();
+</script>
+
+</body>
+
+</html>       

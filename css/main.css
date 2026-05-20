@@ -1,0 +1,563 @@
+*{
+   margin: 0px;
+   padding: 0px;
+   box-sizing: border-box; 
+   font-family: 'Times New Roman', Times, serif; ;
+   
+}
+body
+{ background-image:url(/imgs/background-img/Untitled-1.jpg);}
+:root{
+    --f0nt:'Times New Roman', Times, serif; ;
+    --mycolor: #08364C ;
+    --myhovercolor: #e25f26;
+--mycolor2:#006394;
+--font2:'Times New Roman', Times, serif; 
+}
+
+.myfont
+{
+    font-family: var(--font2);
+}
+.mycolor
+{
+    color: var(--myhovercolor);
+}
+.mycolor1
+{
+    color: var(--mycolor2);
+}
+
+/* nav start */
+.navbar-brand>img
+{
+    height: 70px;
+    width: 140px;
+
+}
+#mynav 
+{
+  font-family:var(--font2); 
+  font-weight:100 !important;
+  font-size: 17px;
+  text-transform:  uppercase !important;
+}
+.nav-item>a
+{
+    color:var(--mycolor2);
+    transition: all 0.5s;
+} 
+.active
+{color: var(--myhovercolor) !important;}
+
+.nav-item>a:hover{
+    color: var(--myhovercolor) !important;
+    text-decoration: underline var(--myhovercolor);
+}
+.dropdown-item
+{
+    color:var(--mycolor2);
+    font-family:var(--font2); 
+    font-weight:100 !important;
+    font-size: 17px;
+    text-transform:  uppercase !important;
+    transition: all 0.5s;
+}
+.dropdown-item:hover
+{
+    color: var(--myhovercolor) !important;
+    text-decoration: underline var(--myhovercolor);
+    background: none !important;
+    
+}
+.nav_icon .fa-solid
+{
+   font-size: 21px;
+   margin: 0px 3px;
+   color: var(--mycolor2);
+   transition: all 0.5s ease-in-out;
+   
+}
+
+.nav_icon>a>i:hover
+{
+    color: var(--myhovercolor) !important;
+   
+   
+}
+/* nav end */
+
+/* sldr start */
+.sldrbtn
+{
+    height: 14px !important;
+    width: 14px !important;
+    border: 2px solid var(--myhovercolor) !important;
+    border-radius: 8px;
+    margin-bottom: 80px;
+    margin-right:5px !important ;
+
+}
+
+.carousel-control-prev-icon
+{
+    height: 40px;
+    background-color: var(--myhovercolor) !important;
+    
+}
+.carousel-control-next-icon
+{
+    height: 40px;
+    background-color: var(--myhovercolor) !important;
+}
+
+.sldrimg
+{
+    
+    height: 700px !important; 
+    opacity:0.9;
+    filter: blur(0px);
+}
+
+.sldrpara
+{
+    margin-bottom: 150px;
+    font-family: var(--f0nt);
+    font-size:2em;
+}
+.sldrpara>.A-heading-a
+{
+   text-align: start;
+   line-height: 200px;
+   text-shadow: 2px  2px 8px var(--mycolor) !important; 
+   text-transform: capitalize;
+   color: var(--myhovercolor);
+}
+.sldrpara>.A-heading-b
+{
+    font-size: 6rem;
+    text-transform: uppercase;
+    text-shadow: 4px  4px 8px var(--mycolor2) !important; 
+    
+   color: white;
+}
+.sldrpara>.B-heading-a
+{
+   text-align: start;
+   
+   text-shadow: 4px  4px 8px var(--mycolor) !important; 
+   font-size: 6rem;
+   text-transform: uppercase;
+}
+.sldrpara>.B-heading-b
+{
+    font-size: 2rem;
+    text-transform: capitalize;
+    text-shadow: 2px  2px 8px var(--mycolor2) !important; 
+    text-decoration:  3px underline;
+}
+.sldrpara>.B-heading-c
+{
+   text-align: end;
+   
+   text-shadow: 4px  4px 8px var(--mycolor) !important; 
+   font-size: 6rem;
+   
+}
+.sldrpara>.C-heading-a
+{
+   text-align: start;
+   margin-bottom: 40px;
+   text-shadow: 2.5px  2.5px 8px var(--mycolor) !important; 
+   font-size: 3rem;
+   text-transform :capitalize;
+   
+}
+.sldrpara>.C-heading-b
+{
+   text-align: start;
+ 
+   text-shadow: 2px  2px 8px var(--mycolor) !important; 
+   font-size: 2rem;
+   text-transform :capitalize;
+   
+}
+.sldrpara>.C-heading-c
+{
+   text-align: end;
+ 
+   text-transform: uppercase;
+   text-shadow: 4px  4px 8px var(--mycolor2) !important; 
+   font-size: 6rem;
+  
+}
+/* sldr end */
+
+
+/* timeslot start*/
+#timeslot
+{
+    height: 160px;
+    position: relative;
+    bottom: 50px;
+}
+#timeslot>a>h3
+{
+    transition: all 0.5s ease-in-out;
+}
+#timeslot>a>h3:hover
+{
+    color: var(--mycolor2);
+}
+#timeslot p{
+    font-size: 20px;
+    color: var(--myhovercolor) !important;
+    
+}
+
+/* timeslot end */
+
+/* card start */
+.maincard:hover
+{
+    margin-top: 10px;
+    margin-left: 10px;
+}
+#newplan
+{
+    font-size: 3em;
+    text-decoration: underline;
+    color: var(--myhovercolor);
+    transition: all 0.5s ease-in-out;
+    background-color: white;
+    
+}
+#newplan:hover
+{
+    color: var(--mycolor2);
+}
+.card-body h5
+{color: var(--mycolor2) !important;
+    font-size: 25px;}
+    .cardpara
+    {
+        font-size: 14px;
+        
+    }
+    #mycardbtn
+    {
+        position: absolute;
+        right: 40px;
+        bottom: 8px;
+        padding: 3px 16px !important;
+        border: 2px solid var(--myhovercolormycolor2) !important;
+        background-color: var(--myhovercolor);
+        border-radius: 20px;
+        font-size: 12px;
+        color: white;
+    }
+    #mycardbtn:hover
+    {
+        color:var(--mycolor2);
+        background-color:white;
+        border: 1px solid var(--mycolor2) !important;
+        transition: all 0.5s ease-in-out;
+    }
+    /* card end */
+    
+    
+    /* aftercard start */
+    #aftercard 
+    {
+        background-color: var(--myhovercolor);
+        transition: all 0.5s ease-in-out;
+        
+        
+        
+    }
+    #aftercard .fa-solid
+    {
+        font-size: 2.5em;
+        color:white;
+        margin: 0px auto;
+        transition: all 0.5s ease-in-out;
+    }
+    .icon>#aftercarda
+    {
+        
+        text-decoration: none;
+        font-family: var(--font2);
+        color: white;
+        
+    }
+    .icon>a>h6
+    {
+        margin-top: 10px;
+        font-weight: 600;
+        transition: all 0.5s ease-in-out;
+        
+    }
+    .icon:hover
+    {
+        background-color: white;
+    }
+    .icon:hover #aftercarda 
+    {
+        color: var(--myhovercolor);
+    }
+    .icon:hover .fa-solid
+    {
+        color: var(--myhovercolor) !important;
+    }
+    /* aftercard end */
+    
+/* subcard start */
+#subcardbg
+{
+    background-position:center center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    position: static;
+    background-size: 100% 100%;
+}
+
+.card-body>h5
+{
+    color: var(--myhovercolor) !important;
+    text-transform: uppercase;
+}
+.subcardcol>a
+{
+    text-decoration: none;
+    color: var(--mycolor2);
+}
+
+#subcard 
+{   border: none;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    transition: all 0.3s ease-in-out;
+    background-position:0px -140px ;
+}
+
+#subcard:hover
+{  
+    background-position: 0px 0px ;
+    transition: all 0.5s ease-in-out;
+    
+    
+    
+}
+
+.mycardbody 
+{      
+    color: var(--mycolor2) !important;
+    font-weight: 600;
+    transition: all 0.5s ease-in-out;
+}
+
+#subcard:hover .mycardbody 
+{   
+    position: relative;
+    
+    color: #ffff !important;
+    overflow: hidden;
+    background-color: #e25e2696;
+    
+}
+#subcard:hover p{
+    position: relative;
+    bottom: 50px;
+    
+}
+#subcard:hover .mycardbody>h5
+{
+    color: var(--mycolor) !important;
+    position: relative;
+    bottom: 50px;
+    font-weight: 700;
+}
+/* subcard end*/
+
+/* fixed */
+#fixed{
+    background-image: url("imgs/slidesrides/Untitled-14C.jpg") ;
+    
+    height: 100px;
+    width: 100%;
+    background-position:center center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    position: static;
+}
+
+/* footer */
+.footer {
+    background-color: var(--myhovercolor);
+  }
+  #footericon_a{
+    text-decoration: none;
+    color: white;
+    
+  }
+  #footer_a:hover
+{  
+    padding:5px 20px;
+    background-color: white;
+    color: var(--myhovercolor) !important;
+    border: 2px solid white !important;
+    border-radius: 30px !important;
+}
+#footericon_a:hover
+{
+   padding: 10px 5px 5px 5px;
+    background-color: white;
+    color: var(--myhovercolor);
+    border: 2px solid white !important;
+    border-radius: 10px !important;
+}
+#footerbtn:hover
+{
+background-color: white;
+color: var(--myhovercolor) !important;
+}
+
+  #galleryimg:hover
+  {
+border: 2px solid var(--myhovercolor);
+  }
+
+  /* ridesdesc.html start*/
+
+  .speccarousel-indicators {
+    position: absolute !important;
+    top: 14px;
+    margin-left:20px !important ;
+    
+   
+   
+}
+
+.speccarousel-indicators>button {
+    height: 100px !important;
+    width: 100px !important;
+    background-size: 100% 100%;
+    border: 2px solid white !important;
+    border-radius: 10px !important;
+    opacity: 1 !important;
+    margin: 5px;
+}
+.speccard
+{
+    border: 1px solid var(--myhovercolor) !important;
+}
+.speccard>h1
+{
+    color: var(--myhovercolor);
+}
+.speccard>p>.myspan
+{
+    font-size: 18px;
+    font-weight: 600;
+    margin-top: 12px;
+}
+.speccard>p>.myspan3a
+{
+   margin-left: 25px !important;
+}
+
+.speccard>p>.fa-solid
+{
+  font-size: 20px;
+  color: var(--myhovercolor);
+}
+
+/* booking */
+.bookingtextdiv
+{
+    backdrop-filter: blur(2px);
+}
+/* contactus */
+.cntactusmaindiv
+{
+    backdrop-filter: blur(1px);
+}
+.formheading 
+{
+    font-size: 20px !important;
+}
+.contacttext>p
+{
+font-size:16px ;
+}
+.contacttext>p>a
+{
+    text-decoration: none;
+font-size:16px ;
+}
+.fa-solid
+{
+    font-size:60px;
+    color: var(--myhovercolor);
+}
+
+#contactusmybtn
+{
+    margin-left: 800px;
+    padding: 4px 16px !important;
+    border: 2px solid var(--myhovercolormycolor2) !important;
+    background-color: var(--myhovercolor);
+    border-radius: 20px;
+    font-size: 14px;
+    color: white;
+}
+
+#contactusmybtn:hover
+{
+    color:var(--mycolor2);
+    background-color:white;
+    border: 1px solid var(--mycolor2) !important;
+    transition: all 0.5s ease-in-out;
+}
+ /* about us */
+
+ #aboutus-col
+ {
+   background-color: rgba(255, 255, 255, 0.685);
+ }
+ #aboutus-col>a
+ {
+    text-decoration: none;
+    color: var(--myhovercolor);
+ }
+ #aboutus-col>.fa-solid
+ {
+     font-size: 120px;
+     margin: 10px 70px;
+    }
+#aboutus-col>h1
+{
+    font-size: 28px;
+}
+#socialicon
+{
+    font-size: 28px !important;
+    margin: 5px 10px;
+}
+#aboutuspara{
+    font-size: 18px;
+}
+
+#aboutus-col>p>a{
+    color: var(--myhovercolor);
+}
+/* timeslot */
+th
+{
+    padding: 1px !important; 
+    color: var(--myhovercolor);
+}
+td{
+    padding: 1px  1px !important;
+   
+}

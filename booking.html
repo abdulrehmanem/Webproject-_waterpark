@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>home-page</title>
+
+  <link rel="stylesheet" href="css/main.css">
+
+  <link rel="stylesheet" href="bootstrap file/css.bootstrap.min.css">
+
+  <script defer src="bootstrap file/bootstrap.bundle.min.js"></script>
+
+  <script defer src="https://kit.fontawesome.com/afaface188.js" crossorigin="anonymous"></script>
+
+  <SCript defer src="main.js"></SCript>
+
+</head>
+
+<body >
+
+  <!-- nav start -->
+  <nav id="dynamic-nav" class="navbar navbar-expand-lg navbar-white bg-white">
+    <div class="container-fluid">
+      <a class="navbar-brand " href="index.html"><img src="imgs/logo.png" alt=""></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mynav">
+        <ul class=" mynavul navbar-nav mx-auto mb-2 mb-lg-0 text-md-center text-sm-center  ">
+          <li class="nav-item">
+            <a class="nav-link active" href="index.html">Home</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="attract.html" id="navbarDropdown" role="button" data-bs-toggle="dropdown">
+              attraction
+            </a>
+            <ul class="dropdown-menu text-md-center">
+              <li><a class="dropdown-item" href="rides&slides.html">rides&slides</a></li>
+             
+              <li><a class="dropdown-item" href="foodzone.html">foodzone</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contactus.html#map">locationMap</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="aboutus.html">aboutus</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contactus.html">contactus</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="gallery.html">gallery</a>
+        </li>
+        </ul>
+
+        <div class=" d-flex justify-content-md-center justify-content-sm-center  nav_icon">
+          <a class="nav-link A" href="contactus.html#map"><i class="fa-solid fa-location-dot"></i></a>
+          <a class="nav-link B" href="foodzone.html"><i class="fa-solid fa-burger"></i></a>
+          <a class="nav-link C" href="contactus.html"><i class="fa-solid fa-magnifying-glass"></i></a>
+        </div>
+      </div>
+    </div>
+  </nav>
+  <!-- nav end -->
+
+        <div class="container  my-5">
+            <div class="row">
+                <div class="col-md-7 col-md-push-5">
+                    <div class="bookingtextdiv p-3">
+                        <h1 class="text-start mycolor">BOOK YOUR VISIT</h1>
+                        <h2 class="text-center mycolor">AND ENJOY YOUR DAY</h2>
+                        <h4 class=" mycolor1 mt-5">  ADULT TICKET PRICE: 80$</h4> 
+                        <h4 class=" mycolor1 mb-4">  CHILDERN TICKET PRICE: 120$</h4> 
+                        <h1 class="text-center mycolor pt-5" id="discountherf">DISCOUNT</h1>
+                        <h5 class="mycolor1 text-decoration-underline ms-5">FOR FAMILY</h5>
+                        <p class="mycolor1 text-capitalize">with family you get %15 OFF </p>
+                        <h5 class="mycolor1 text-decoration-underline ms-2">THROUGH ONLINE BOOKING</h5>
+                        <p class="mycolor1 text-capitalize">through "paymt" Payment you get %10 OFF </p>
+                        
+                    </div>
+                </div>
+                <div class=" card p-3 col-md-4 col-md-pull-7">
+                    <div class="booking-form">
+                        <form>
+                            <div class="form-group my-3">
+                                <span class="form-label formheading mycolor">NAME</span>
+                                <input class="form-control mycolor" type="text"
+                                    placeholder="Enter your name" required>
+                            </div>
+                            <div class="form-group my-3">
+                                <span class="form-label formheading mycolor">EMAIL</span>
+                                <input class="form-control " id="email" type="email"
+                                    placeholder="Enter your @gmail.com" required>
+                            </div>
+                            <div class="row">
+                                <div class="col-sm-6">
+                                    <div class="form-group my-3">
+                                        <span class="form-label formheading mycolor"> BOOKED  DATE</span>
+                                        <input class="form-control" type="date" required>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class=" form-group row my-3">
+                                <span class="form-label formheading mycolor">TICKETS</span>
+                                <div class="col-md-3">
+                                  <label class="form-label mycolor1">ADULTS</label>
+                                  <select class="form-select"  required>
+                                    <option selected disabled value=""></option>
+                                    <option value="">0</option>
+                                    <option value="">1</option>
+                                    <option value="">2</option>
+                                    <option value="">3</option>
+                                    <option value="">4</option>
+                                    <option value="">5</option>
+                                    <option value="">6</option>
+                                    <option value="">7</option>
+                                    <option value="">8</option>
+                                    <option value="">9</option>
+                                    <option value="">10</option>
+                                    <option value="">11</option>
+                                    <option value="">12</option>
+                                  </select>
+                                </div>
+                                <div class="col-md-3">
+                                  <label class="form-label mycolor1">CHLIDERNS</label>
+                                  <select class="form-select"  required>
+                                    <option  selected disabled value=""></option>
+                                    <option value="">0</option>
+                                    <option value="">1</option>
+                                    <option value="">2</option>
+                                    <option value="">3</option>
+                                    <option value="">4</option>
+                                    <option value="">5</option>
+                                    <option value="">6</option>
+                                    <option value="">7</option>
+                                    <option value="">8</option>
+                                    <option value="">9</option>
+                                    <option value="">10</option>
+                                    <option value="">11</option>
+                                    <option value="">12</option>
+                                  </select>
+                                </div>
+                            </div>
+                                <div class="row">
+                                    <div class="col-sm-6">
+                                        <div class="form-group my-3">
+                                            <span class="form-label formheading mycolor">PAYMENT METHOD</span>
+                             
+                                 <div class="form-check ">
+                                     <input  type="radio" name="flexRadioDefault" required >
+                                     <label class="form-check-label mycolor1" >
+                                      Bank transfers
+                                     </label>
+                                   </div>
+                                 <div class="form-check ">
+                                     <input  type="radio" name="flexRadioDefault" >
+                                     <label class="form-check-label mycolor1" >
+                                       paypal
+                                     </label>
+                                   </div>
+                                 <div class="form-check ">
+                                     <input  type="radio" name="flexRadioDefault" >
+                                     <label class="form-check-label mycolor1" >
+                                      paytm
+                                     </label>
+                                   </div>
+                                  
+                             
+                                        </div>
+                                    </div>
+                                   
+                                </div>
+                            
+                            <div class="form-btn my-3">
+                                <button id="mycardbtn" class="submit-btn ">Check availability</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    
+  <!-- footer start     -->
+  <div class="container-fluid footer my-auto">
+
+    <footer class="text-center text-lg-start  mt-xl-5 pt-4">
+    
+    <div class="container p-4">
+      
+      <div class="row">
+       
+        <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
+          <h5 class="text-uppercase mb-4 text-white border-bottom text-center">ATTRACTION</h5>
+  
+          <ul class="list-unstyled mb-4 text-center">
+            <li>
+              <a id="footer_a"  href="rides&slides.html" class="text-white">Rides&Slides</a>
+            </li>
+            <li>
+              <a  id="footer_a" href="foodzone.html" class="text-white">FoodZone</a>
+            </li>
+          </ul>
+        </div>
+        
+  
+        <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
+          <h5 class="text-uppercase mb-4 text-white border-bottom text-center">PAGES</h5>
+  
+          <ul class="list-unstyled text-center">
+            <li>
+              <a  id="footer_a" href="index.html" class="text-white">Home</a>
+            </li>
+            <li>
+              <a id="footer_a"  href="aboutus.html" class="text-white">About Us</a>
+            </li>
+            <li>
+              <a id="footer_a"  href="contactus.html" class="text-white">Contact US</a>
+            </li>
+            <li>
+              <a id="footer_a"  href="gallery.html" class="text-white">Gallery</a>
+            </li>
+            <li>
+              <a id="footer_a"  href="#!" class="text-white">Payment</a>
+            </li>
+          </ul>
+        </div>
+       
+  
+      
+        <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
+          <h5 class="text-uppercase mb-4 text-white border-bottom text-center">SOCIAL MEDIA</h5>
+  
+          <ul class="list-unstyled  text-center">
+            <li>
+              <a id="footericon_a"  href="https://www.facebook.com/"> <i id="socialicon" class="fa-brands fa-square-facebook"></i> </a>
+            </li>
+            <li>
+              <a id="footericon_a"  href="https://www.instagram.com/"> <i id="socialicon" class="fa-brands fa-square-instagram"></i> </a>
+            <li>
+              <a id="footericon_a"  href="https://www.youtube.com/"> <i id="socialicon" class="fa-brands fa-square-youtube"></i> </a>
+            </li>
+          </ul>
+        </div>
+       
+  
+        
+        <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
+          <h5 class="text-uppercase mb-4 text-white border-bottom text-center">Sign IN FOR BOOKING</h5>
+  
+          <div class="form-outline form-white mb-4">
+            <input type="email" id="email" class="form-control" required />
+            <label class="form-label text-white" >Email address</label>
+          </div>
+  
+         <a href="booking.html"> <button id="footerbtn" type="submit" class="btn btn-outline-white btn-block text-white">SIGN IN</button>
+        </div></a>
+       
+      </div>
+     
+    </div>
+   
+  
+    
+  
+    
+  </footer>
+  
+  </div>
+  <!--footer end -->
+
+
+</body>
+</html>
